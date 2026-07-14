@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "请求头修改器",
+  "version": "2.2",
+  "permissions": [
+    "declarativeNetRequest",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "修改请求头"
+  }
+}
